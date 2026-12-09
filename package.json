@@ -1,13 +1,13 @@
 {
   "name": "udid-finder",
-  "version": "1.0.0",
-  "description": "Website for iOS users to get their device UDID via a Profile Service mobileconfig",
+  "version": "2.0.0",
+  "description": "Website + Telegram bot for iOS users to get their device UDID via a Profile Service mobileconfig",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "engines": {
-    "node": ">=16"
+    "node": ">=20.12"
   },
   "license": "MIT"
 }
